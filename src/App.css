@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; }
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 2rem; }
+h1,h2,h3 { margin: 0.6rem 0; }
+.row { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+input[type=text] { flex: 1 1 420px; padding: 0.6rem; font-size: 1rem; }
+button { padding: 0.6rem 1rem; font-size: 1rem; cursor: pointer; }
+pre { background: #111; color: #eee; padding: 1rem; overflow: auto; border-radius: 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px,1fr)); gap: 1rem; }
+ul.tree { list-style: none; padding-left: 1rem; border-left: 2px solid #ccc; }
+ul.tree li { margin: 0.2rem 0; }
+.card { border: 1px solid #ddd; border-radius: 8px; padding: 1rem; }
+.muted { color: #777; font-size: 0.9rem; }
+hr { opacity: 0.4; }
+.status { margin-top: .5rem; min-height: 1.4rem; }
